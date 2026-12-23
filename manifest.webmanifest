@@ -1,0 +1,33 @@
+{
+  "name": "Desa Muara Asam-Asam",
+  "short_name": "Muara Asam",
+  "description": "Portal resmi Pemerintah Desa Muara Asam-Asam, Kecamatan Jorong, Kabupaten Tanah Laut, Kalimantan Selatan.",
+  "lang": "id-ID",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0C3D52",
+  "background_color": "#FAFAF9",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
