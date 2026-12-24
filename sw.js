@@ -1,6 +1,6 @@
 /* Service Worker Ringan & Aman - Portal Desa Muara Asam-Asam V2 */
-const STATIC_CACHE = 'desa-maa-static-v2-f1';
-const MEDIA_CACHE = 'desa-maa-media-v2-f1';
+const STATIC_CACHE = 'desa-maa-static-v2-f2';
+const MEDIA_CACHE = 'desa-maa-media-v2-f2';
 const MAX_MEDIA_ENTRIES = 60;
 
 function getBasePath() {
@@ -55,7 +55,8 @@ self.addEventListener('install', (event) => {
       .then((cache) =>
         cache.addAll([
           basePath + 'offline.html',
-          basePath + 'emblem-desa.svg',
+          basePath + 'logo-tanah-laut.svg',
+          basePath + 'favicon.png',
           basePath + 'icons/icon-192.png',
         ])
       )
@@ -104,7 +105,9 @@ self.addEventListener('fetch', (event) => {
   if (
     relPath.startsWith('assets/') ||
     relPath.startsWith('icons/') ||
-    relPath === 'emblem-desa.svg'
+    relPath === 'logo-tanah-laut.svg' ||
+    relPath === 'favicon.png' ||
+    relPath === 'favicon.ico'
   ) {
     event.respondWith(
       caches.open(STATIC_CACHE).then(async (cache) => {
